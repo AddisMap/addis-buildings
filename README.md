@@ -44,7 +44,7 @@ Good enough for a game, a visualisation or a first impression. This is **not sur
 
 If you use the models, please credit:
 
-> Addis buildings, CC BY-SA 4.0. Photos: Mapillary contributors (see photos.csv), CC BY-SA 4.0. Outlines: © OpenStreetMap contributors, ODbL.
+> Addis Buildings (map.et), CC BY-SA 4.0. Photos: Mapillary contributors (see photos.csv), CC BY-SA 4.0. Outlines: © OpenStreetMap contributors, ODbL.
 
 The photos were changed: cropped, straightened, blended and joined. Some outlines come from [Overture Maps](https://overturemaps.org), which combines OpenStreetMap with open building footprints from Google and Microsoft.
 
