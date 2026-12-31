@@ -2,6 +2,8 @@
 
 Textured 3D models of buildings along the main streets of Bole, Addis Ababa, made from street photos on [Mapillary](https://www.mapillary.com) and outlines from [OpenStreetMap](https://www.openstreetmap.org).
 
+See them in use: [Addis Racer](https://addis-racer.page.et/), a car racing game in the browser.
+
 ![Nine of the houses](preview.jpg)
 
 | | |
