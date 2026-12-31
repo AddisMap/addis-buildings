@@ -1,0 +1,6145 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7912489,
+       8.988274
+      ],
+      [
+       38.7914581,
+       8.9882251
+      ],
+      [
+       38.7917382,
+       8.9883029
+      ],
+      [
+       38.7915463,
+       8.9884756
+      ],
+      [
+       38.7913289,
+       8.9883608
+      ],
+      [
+       38.7912489,
+       8.988274
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "tk2",
+    "model": "houses/tk2.glb",
+    "origin": [
+     38.7914942,
+     8.988333
+    ],
+    "height_m": 31,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1069354849381035",
+     "1181281638405794",
+     "2228228444191476",
+     "985991923103158"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7929377,
+       8.989358
+      ],
+      [
+       38.7930878,
+       8.9894892
+      ],
+      [
+       38.7930878,
+       8.9895325
+      ],
+      [
+       38.7930323,
+       8.9895986
+      ],
+      [
+       38.792854,
+       8.9894421
+      ],
+      [
+       38.7929377,
+       8.989358
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "glas",
+    "model": "houses/glas.glb",
+    "origin": [
+     38.7929811,
+     8.9894764
+    ],
+    "height_m": 25,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1,
+     2
+    ],
+    "photos": [
+     "1091860102585247",
+     "2094688974807196"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7931705,
+       8.9895995
+      ],
+      [
+       38.793256,
+       8.9896781
+      ],
+      [
+       38.7931469,
+       8.9897984
+      ],
+      [
+       38.7930623,
+       8.9897197
+      ],
+      [
+       38.7931705,
+       8.9895995
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "grau",
+    "model": "houses/grau.glb",
+    "origin": [
+     38.793159,
+     8.9896989
+    ],
+    "height_m": 11.5,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1,
+     2
+    ],
+    "photos": [
+     "3507873472705368"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7923193,
+       8.9886754
+      ],
+      [
+       38.7925148,
+       8.988877
+      ],
+      [
+       38.7924075,
+       8.9890253
+      ],
+      [
+       38.7921993,
+       8.9888237
+      ],
+      [
+       38.7923193,
+       8.9886754
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rohbau",
+    "model": "houses/rohbau.glb",
+    "origin": [
+     38.7923591,
+     8.98885
+    ],
+    "height_m": 25,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "2184241275861222"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7918719,
+       8.9883237
+      ],
+      [
+       38.7920256,
+       8.9884611
+      ],
+      [
+       38.7918018,
+       8.9886935
+      ],
+      [
+       38.7916973,
+       8.9885542
+      ],
+      [
+       38.7915654,
+       8.9884575
+      ],
+      [
+       38.7917382,
+       8.9883029
+      ],
+      [
+       38.7917636,
+       8.9882731
+      ],
+      [
+       38.7918719,
+       8.9883237
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "bank",
+    "model": "houses/bank.glb",
+    "origin": [
+     38.7918006,
+     8.9884676
+    ],
+    "height_m": 31,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     5,
+     6
+    ],
+    "photos": [
+     "1069354849381035",
+     "953848411107730"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7906669,
+       8.9876284
+      ],
+      [
+       38.7906578,
+       8.9877098
+      ],
+      [
+       38.7905214,
+       8.9878002
+      ],
+      [
+       38.7904577,
+       8.9876646
+      ],
+      [
+       38.7906396,
+       8.987547
+      ],
+      [
+       38.7906669,
+       8.9876284
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "skylight",
+    "model": "houses/skylight.glb",
+    "origin": [
+     38.7905723,
+     8.9876746
+    ],
+    "height_m": 38,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "921355097099796"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7905214,
+       8.9878002
+      ],
+      [
+       38.7902212,
+       8.9879177
+      ],
+      [
+       38.7902394,
+       8.987764
+      ],
+      [
+       38.7904122,
+       8.9877007
+      ],
+      [
+       38.7904577,
+       8.9876646
+      ],
+      [
+       38.7905214,
+       8.9878002
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "skylight2",
+    "model": "houses/skylight2.glb",
+    "origin": [
+     38.7903625,
+     8.9877929
+    ],
+    "height_m": 33,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "921355097099796"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.79185,
+       8.9886917
+      ],
+      [
+       38.7920665,
+       8.9884882
+      ],
+      [
+       38.7921029,
+       8.9885262
+      ],
+      [
+       38.7918864,
+       8.9887297
+      ],
+      [
+       38.79185,
+       8.9886917
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rohbau2",
+    "model": "houses/rohbau2.glb",
+    "origin": [
+     38.7919764,
+     8.988609
+    ],
+    "height_m": 33,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     1,
+     2
+    ],
+    "photos": [
+     "2184241275861222"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7818499,
+       8.9919919
+      ],
+      [
+       38.7820991,
+       8.9919864
+      ],
+      [
+       38.7821037,
+       8.9922034
+      ],
+      [
+       38.781859,
+       8.9922034
+      ],
+      [
+       38.7818499,
+       8.9919919
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "wassamar",
+    "model": "houses/wassamar.glb",
+    "origin": [
+     38.7819785,
+     8.9920959
+    ],
+    "height_m": 26,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1011520038332677",
+     "1342146271440740",
+     "1740704553838861"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.781709,
+       8.9920443
+      ],
+      [
+       38.7818454,
+       8.9920072
+      ],
+      [
+       38.7818572,
+       8.9923345
+      ],
+      [
+       38.7817517,
+       8.9923345
+      ],
+      [
+       38.7817499,
+       8.9922595
+      ],
+      [
+       38.7817172,
+       8.9922622
+      ],
+      [
+       38.781709,
+       8.9920443
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "kz",
+    "model": "houses/kz.glb",
+    "origin": [
+     38.7817872,
+     8.9921729
+    ],
+    "height_m": 25,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1342146271440740"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.781608,
+       8.9922405
+      ],
+      [
+       38.7816626,
+       8.9920913
+      ],
+      [
+       38.7816953,
+       8.9920769
+      ],
+      [
+       38.7817035,
+       8.9922785
+      ],
+      [
+       38.7816481,
+       8.9922722
+      ],
+      [
+       38.781608,
+       8.9922405
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "diamond",
+    "model": "houses/diamond.glb",
+    "origin": [
+     38.7816657,
+     8.9921922
+    ],
+    "height_m": 30,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1342146271440740",
+     "1686284029365651",
+     "1789589482115140"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7825202,
+       8.9913183
+      ],
+      [
+       38.7823647,
+       8.9913707
+      ],
+      [
+       38.7823174,
+       8.991236
+      ],
+      [
+       38.7824729,
+       8.9911826
+      ],
+      [
+       38.7825202,
+       8.9913183
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "yadea",
+    "model": "houses/yadea.glb",
+    "origin": [
+     38.7824189,
+     8.9912769
+    ],
+    "height_m": 35,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1627314605327037",
+     "3928823717424437"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7819891,
+       8.9914901
+      ],
+      [
+       38.78197,
+       8.9915497
+      ],
+      [
+       38.7818036,
+       8.9916013
+      ],
+      [
+       38.7818281,
+       8.9914693
+      ],
+      [
+       38.7819891,
+       8.9914901
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "armah",
+    "model": "houses/armah.glb",
+    "origin": [
+     38.7818874,
+     8.991528
+    ],
+    "height_m": 44,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     1,
+     2
+    ],
+    "photos": [
+     "1462866568940495"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7821701,
+       8.9914774
+      ],
+      [
+       38.7820418,
+       8.9915344
+      ],
+      [
+       38.7820346,
+       8.9914846
+      ],
+      [
+       38.7821137,
+       8.991358
+      ],
+      [
+       38.7821701,
+       8.9914774
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "beige",
+    "model": "houses/beige.glb",
+    "origin": [
+     38.7820991,
+     8.9914571
+    ],
+    "height_m": 34.5,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "3928823717424437"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.782643,
+       8.9919982
+      ],
+      [
+       38.7826421,
+       8.9918137
+      ],
+      [
+       38.7830186,
+       8.991811
+      ],
+      [
+       38.7830204,
+       8.9919955
+      ],
+      [
+       38.782643,
+       8.9919982
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "ramada",
+    "model": "houses/ramada.glb",
+    "origin": [
+     38.782831,
+     8.9919046
+    ],
+    "height_m": 36.5,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1182630834202722"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7788425,
+       8.9936157
+      ],
+      [
+       38.7788734,
+       8.9934385
+      ],
+      [
+       38.7790171,
+       8.9934675
+      ],
+      [
+       38.7789871,
+       8.993641
+      ],
+      [
+       38.7788425,
+       8.9936157
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "laden",
+    "model": "houses/laden.glb",
+    "origin": [
+     38.7789297,
+     8.9935407
+    ],
+    "height_m": 14,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "2601033190390854"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7788152,
+       8.9937613
+      ],
+      [
+       38.7788425,
+       8.9936212
+      ],
+      [
+       38.778958,
+       8.9936447
+      ],
+      [
+       38.7789325,
+       8.9937821
+      ],
+      [
+       38.7788152,
+       8.9937613
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "stein",
+    "model": "houses/stein.glb",
+    "origin": [
+     38.7788868,
+     8.9937024
+    ],
+    "height_m": 8,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "3998521390456694"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7787779,
+       8.993953
+      ],
+      [
+       38.7788061,
+       8.9938273
+      ],
+      [
+       38.7788934,
+       8.9938436
+      ],
+      [
+       38.7788725,
+       8.9939702
+      ],
+      [
+       38.7787779,
+       8.993953
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "glashalle",
+    "model": "houses/glashalle.glb",
+    "origin": [
+     38.7788373,
+     8.9938993
+    ],
+    "height_m": 7.6,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1782638039525927"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.778897,
+       8.9939946
+      ],
+      [
+       38.7789325,
+       8.9938165
+      ],
+      [
+       38.7790825,
+       8.9938454
+      ],
+      [
+       38.779048,
+       8.9940235
+      ],
+      [
+       38.778897,
+       8.9939946
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "weiss",
+    "model": "houses/weiss.glb",
+    "origin": [
+     38.77899,
+     8.9939201
+    ],
+    "height_m": 49,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "2601033190390854",
+     "3909796202502108"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7787679,
+       8.9940976
+      ],
+      [
+       38.7787843,
+       8.9940163
+      ],
+      [
+       38.7788916,
+       8.9940353
+      ],
+      [
+       38.7788779,
+       8.9941365
+      ],
+      [
+       38.7787679,
+       8.9940976
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "band",
+    "model": "houses/band.glb",
+    "origin": [
+     38.7788322,
+     8.9940723
+    ],
+    "height_m": 24,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1515159893135922",
+     "1680832370085947",
+     "2473868196415232"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7796682,
+       8.9998879
+      ],
+      [
+       38.7796455,
+       8.9996899
+      ],
+      [
+       38.7798174,
+       8.9996718
+      ],
+      [
+       38.7798401,
+       8.9998707
+      ],
+      [
+       38.7796682,
+       8.9998879
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "desalegn",
+    "model": "houses/desalegn.glb",
+    "origin": [
+     38.7797429,
+     8.99978
+    ],
+    "height_m": 32,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1063216973043107"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7796919,
+       9.0000769
+      ],
+      [
+       38.7796682,
+       8.9998915
+      ],
+      [
+       38.7798219,
+       8.9998734
+      ],
+      [
+       38.7798456,
+       9.0000588
+      ],
+      [
+       38.7796919,
+       9.0000769
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "marmor",
+    "model": "houses/marmor.glb",
+    "origin": [
+     38.7797569,
+     8.9999751
+    ],
+    "height_m": 22,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     3
+    ],
+    "photos": [
+     "1213042881052450",
+     "902732135597556"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7798183,
+       9.0007622
+      ],
+      [
+       38.7797965,
+       9.0005497
+      ],
+      [
+       38.7799047,
+       9.0005389
+      ],
+      [
+       38.7799265,
+       9.0007514
+      ],
+      [
+       38.7798183,
+       9.0007622
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "brautglas",
+    "model": "houses/brautglas.glb",
+    "origin": [
+     38.7798615,
+     9.0006505
+    ],
+    "height_m": 44,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1326546442990881",
+     "1406420471534493",
+     "1544317190535790"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.77967,
+       9.0035072
+      ],
+      [
+       38.7798674,
+       9.0035416
+      ],
+      [
+       38.779831,
+       9.0037459
+      ],
+      [
+       38.7796337,
+       9.0037116
+      ],
+      [
+       38.77967,
+       9.0035072
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "bogen",
+    "model": "houses/bogen.glb",
+    "origin": [
+     38.7797505,
+     9.0036266
+    ],
+    "height_m": 45,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1057820956962715",
+     "1568162374812288",
+     "27333047046369224"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7807113,
+       9.0029765
+      ],
+      [
+       38.7805586,
+       9.0028354
+      ],
+      [
+       38.7806831,
+       9.0027043
+      ],
+      [
+       38.7808359,
+       9.0028454
+      ],
+      [
+       38.7807113,
+       9.0029765
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "moebel",
+    "model": "houses/moebel.glb",
+    "origin": [
+     38.7806972,
+     9.0028404
+    ],
+    "height_m": 40,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     2,
+     3
+    ],
+    "photos": [
+     "1048071927737374",
+     "1060579396420760",
+     "1612744780489464"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7810633,
+       9.0033969
+      ],
+      [
+       38.7811633,
+       9.0032911
+      ],
+      [
+       38.7812452,
+       9.0033653
+      ],
+      [
+       38.7811451,
+       9.0034711
+      ],
+      [
+       38.7810633,
+       9.0033969
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "ecktower",
+    "model": "houses/ecktower.glb",
+    "origin": [
+     38.7811542,
+     9.0033811
+    ],
+    "height_m": 50,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     3
+    ],
+    "photos": [
+     "898794636035110"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7804903,
+       9.0040479
+      ],
+      [
+       38.7807905,
+       9.0040841
+      ],
+      [
+       38.7807632,
+       9.0042649
+      ],
+      [
+       38.7804722,
+       9.0042378
+      ],
+      [
+       38.7804903,
+       9.0040479
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "netzhaus",
+    "model": "houses/netzhaus.glb",
+    "origin": [
+     38.780628,
+     9.004158
+    ],
+    "height_m": 25,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     3
+    ],
+    "photos": [
+     "1335434662136556"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7806741,
+       9.0038635
+      ],
+      [
+       38.7807877,
+       9.0038861
+      ],
+      [
+       38.7807723,
+       9.0039647
+      ],
+      [
+       38.7806586,
+       9.0039421
+      ],
+      [
+       38.7806741,
+       9.0038635
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "grauklein",
+    "model": "houses/grauklein.glb",
+    "origin": [
+     38.7807232,
+     9.0039141
+    ],
+    "height_m": 11,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "898794636035110"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7900657,
+       8.9940271
+      ],
+      [
+       38.7899502,
+       8.9938816
+      ],
+      [
+       38.7900739,
+       8.9937929
+      ],
+      [
+       38.790184,
+       8.9939322
+      ],
+      [
+       38.7900657,
+       8.9940271
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rossa",
+    "model": "houses/rossa.glb",
+    "origin": [
+     38.790068,
+     8.9939088
+    ],
+    "height_m": 27,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     3
+    ],
+    "photos": [
+     "1437725054801811"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7899348,
+       8.9938626
+      ],
+      [
+       38.7898729,
+       8.9937848
+      ],
+      [
+       38.7899302,
+       8.9937396
+      ],
+      [
+       38.7899921,
+       8.9938174
+      ],
+      [
+       38.7899348,
+       8.9938626
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rotbau",
+    "model": "houses/rotbau.glb",
+    "origin": [
+     38.7899325,
+     8.9938011
+    ],
+    "height_m": 9,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1437725054801811"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7902531,
+       8.9945226
+      ],
+      [
+       38.7901849,
+       8.9944403
+      ],
+      [
+       38.7901858,
+       8.9943915
+      ],
+      [
+       38.7902458,
+       8.9943336
+      ],
+      [
+       38.7903413,
+       8.9944512
+      ],
+      [
+       38.7902531,
+       8.9945226
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "gelbeck",
+    "model": "houses/gelbeck.glb",
+    "origin": [
+     38.7902536,
+     8.9944302
+    ],
+    "height_m": 15.5,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1,
+     2
+    ],
+    "photos": [
+     "1437725054801811"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7853649,
+       8.9991609
+      ],
+      [
+       38.7855359,
+       8.9991383
+      ],
+      [
+       38.7855968,
+       8.9992378
+      ],
+      [
+       38.7854558,
+       8.9993219
+      ],
+      [
+       38.7853649,
+       8.9991609
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "netz887",
+    "model": "houses/netz887.glb",
+    "origin": [
+     38.7854826,
+     8.9992171
+    ],
+    "height_m": 34,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1591876025913249"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7903431,
+       8.9943282
+      ],
+      [
+       38.7905077,
+       8.9941655
+      ],
+      [
+       38.7905659,
+       8.9942197
+      ],
+      [
+       38.7904168,
+       8.9943915
+      ],
+      [
+       38.7903431,
+       8.9943282
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "majestic",
+    "model": "houses/majestic.glb",
+    "origin": [
+     38.7904557,
+     8.9942789
+    ],
+    "height_m": 25,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1977458910301172"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7918764,
+       8.9930262
+      ],
+      [
+       38.7916627,
+       8.9928861
+      ],
+      [
+       38.7917582,
+       8.9927459
+      ],
+      [
+       38.7919737,
+       8.9928861
+      ],
+      [
+       38.7918764,
+       8.9930262
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "reality",
+    "model": "houses/reality.glb",
+    "origin": [
+     38.7918179,
+     8.9928861
+    ],
+    "height_m": 37,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1594305328978811",
+     "1735128537500770",
+     "2307890223106171"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7803994,
+       8.9919702
+      ],
+      [
+       38.7802948,
+       8.9919864
+      ],
+      [
+       38.7802903,
+       8.9917423
+      ],
+      [
+       38.7804767,
+       8.9917061
+      ],
+      [
+       38.7803994,
+       8.9919702
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rotband",
+    "model": "houses/rotband.glb",
+    "origin": [
+     38.7803672,
+     8.9918394
+    ],
+    "height_m": 51,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "836156195213078"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7917536,
+       8.9927369
+      ],
+      [
+       38.7918582,
+       8.9925244
+      ],
+      [
+       38.7920992,
+       8.9926917
+      ],
+      [
+       38.7919764,
+       8.9928816
+      ],
+      [
+       38.7917536,
+       8.9927369
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "balkon",
+    "model": "houses/balkon.glb",
+    "origin": [
+     38.7919221,
+     8.9927065
+    ],
+    "height_m": 33,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1594305328978811"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7828276,
+       8.991123
+      ],
+      [
+       38.7826912,
+       8.9911664
+      ],
+      [
+       38.7826548,
+       8.9910461
+      ],
+      [
+       38.7827867,
+       8.9910009
+      ],
+      [
+       38.7828276,
+       8.991123
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "orange",
+    "model": "houses/orange.glb",
+    "origin": [
+     38.7827404,
+     8.9910843
+    ],
+    "height_m": 28,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1398353544098013",
+     "988951352594654"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7815862,
+       8.9916881
+      ],
+      [
+       38.7814516,
+       8.9916637
+      ],
+      [
+       38.7814043,
+       8.9914485
+      ],
+      [
+       38.7815271,
+       8.9914168
+      ],
+      [
+       38.7815862,
+       8.9916881
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "blauglas",
+    "model": "houses/blauglas.glb",
+    "origin": [
+     38.7814948,
+     8.9915541
+    ],
+    "height_m": 21,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1358482683009571"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7785824,
+       8.9928273
+      ],
+      [
+       38.7786024,
+       8.9929322
+      ],
+      [
+       38.7784887,
+       8.9929548
+      ],
+      [
+       38.7783696,
+       8.9929313
+      ],
+      [
+       38.7783505,
+       8.9928264
+      ],
+      [
+       38.7784741,
+       8.9928038
+      ],
+      [
+       38.7785824,
+       8.9928273
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "wohn",
+    "model": "houses/wohn.glb",
+    "origin": [
+     38.7784765,
+     8.9928793
+    ],
+    "height_m": 15,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "745517644417392"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7857641,
+       8.9905515
+      ],
+      [
+       38.786017,
+       8.9905099
+      ],
+      [
+       38.7860533,
+       8.9907242
+      ],
+      [
+       38.7858005,
+       8.9907658
+      ],
+      [
+       38.7857641,
+       8.9905515
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "botschaft",
+    "model": "houses/botschaft.glb",
+    "origin": [
+     38.7859087,
+     8.9906379
+    ],
+    "height_m": 25,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0
+    ],
+    "photos": [
+     "1747986679309988"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7861616,
+       8.9905633
+      ],
+      [
+       38.7861379,
+       8.990368
+      ],
+      [
+       38.7862698,
+       8.9902957
+      ],
+      [
+       38.7863944,
+       8.9906004
+      ],
+      [
+       38.7863971,
+       8.9909014
+      ],
+      [
+       38.7863016,
+       8.9909783
+      ],
+      [
+       38.7862098,
+       8.9908761
+      ],
+      [
+       38.7861616,
+       8.9905633
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "spirale",
+    "model": "houses/spirale.glb",
+    "origin": [
+     38.7862752,
+     8.9906383
+    ],
+    "height_m": 32,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "319148021190424"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7797264,
+       8.9982251
+      ],
+      [
+       38.7794854,
+       8.9982071
+      ],
+      [
+       38.7794554,
+       8.9979358
+      ],
+      [
+       38.7795309,
+       8.9978454
+      ],
+      [
+       38.7797264,
+       8.997981
+      ],
+      [
+       38.7797264,
+       8.9982251
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "netzturm",
+    "model": "houses/netzturm.glb",
+    "origin": [
+     38.7795919,
+     8.9980558
+    ],
+    "height_m": 43,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     1,
+     2,
+     3
+    ],
+    "photos": [
+     "27614637734872321"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7850921,
+       8.9911456
+      ],
+      [
+       38.7850602,
+       8.9907251
+      ],
+      [
+       38.7852285,
+       8.9906799
+      ],
+      [
+       38.7852585,
+       8.9911365
+      ],
+      [
+       38.7850921,
+       8.9911456
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "momona",
+    "model": "houses/momona.glb",
+    "origin": [
+     38.7851609,
+     8.9909207
+    ],
+    "height_m": 33,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1643517223611415",
+     "1696822108246730"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.784892,
+       8.9903725
+      ],
+      [
+       38.7847919,
+       8.9904132
+      ],
+      [
+       38.7847283,
+       8.990264
+      ],
+      [
+       38.7848374,
+       8.9902143
+      ],
+      [
+       38.784892,
+       8.9903725
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "alem",
+    "model": "houses/alem.glb",
+    "origin": [
+     38.7848122,
+     8.9903146
+    ],
+    "height_m": 27,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1198938902690076"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.785856,
+       8.9898617
+      ],
+      [
+       38.7857469,
+       8.9898797
+      ],
+      [
+       38.7857014,
+       8.9897351
+      ],
+      [
+       38.7858105,
+       8.9896989
+      ],
+      [
+       38.785856,
+       8.9898617
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "friend",
+    "model": "houses/friend.glb",
+    "origin": [
+     38.7857795,
+     8.989793
+    ],
+    "height_m": 34,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "398669799897276"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7844464,
+       8.9904042
+      ],
+      [
+       38.7840826,
+       8.990594
+      ],
+      [
+       38.7839917,
+       8.9904132
+      ],
+      [
+       38.7843554,
+       8.9902324
+      ],
+      [
+       38.7844464,
+       8.9904042
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "noah",
+    "model": "houses/noah.glb",
+    "origin": [
+     38.7842179,
+     8.9904117
+    ],
+    "height_m": 43,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "395716893058570"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7839917,
+       8.9906212
+      ],
+      [
+       38.783837,
+       8.9907116
+      ],
+      [
+       38.783737,
+       8.9905759
+      ],
+      [
+       38.7838825,
+       8.9904675
+      ],
+      [
+       38.7839917,
+       8.9906212
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "tuerkis",
+    "model": "houses/tuerkis.glb",
+    "origin": [
+     38.7838633,
+     8.9905929
+    ],
+    "height_m": 22,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "395716893058570"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7885024,
+       8.9889033
+      ],
+      [
+       38.7884024,
+       8.9889485
+      ],
+      [
+       38.7883296,
+       8.9887767
+      ],
+      [
+       38.7884388,
+       8.9887315
+      ],
+      [
+       38.7885024,
+       8.9889033
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "terrasse",
+    "model": "houses/terrasse.glb",
+    "origin": [
+     38.7884177,
+     8.988839
+    ],
+    "height_m": 18,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "3712464049070040"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7819636,
+       9.0020949
+      ],
+      [
+       38.7820728,
+       9.001991
+      ],
+      [
+       38.7822092,
+       9.0021266
+      ],
+      [
+       38.7820909,
+       9.0022486
+      ],
+      [
+       38.7819636,
+       9.0020949
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "weisslang",
+    "model": "houses/weisslang.glb",
+    "origin": [
+     38.7820851,
+     9.002117
+    ],
+    "height_m": 20,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1083252854125338"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7792353,
+       8.9972486
+      ],
+      [
+       38.7792126,
+       8.9971311
+      ],
+      [
+       38.7793536,
+       8.9971582
+      ],
+      [
+       38.7793263,
+       8.9972848
+      ],
+      [
+       38.7792353,
+       8.9972486
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "weisseck",
+    "model": "houses/weisseck.glb",
+    "origin": [
+     38.7792838,
+     8.9972018
+    ],
+    "height_m": 26,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "4490901031240422"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7796173,
+       8.992538
+      ],
+      [
+       38.779781,
+       8.9925741
+      ],
+      [
+       38.7798083,
+       8.9927278
+      ],
+      [
+       38.7796446,
+       8.9927459
+      ],
+      [
+       38.7796173,
+       8.992538
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "ziegel",
+    "model": "houses/ziegel.glb",
+    "origin": [
+     38.7797088,
+     8.992647
+    ],
+    "height_m": 26,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1053647847778286"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7928222,
+       8.9911184
+      ],
+      [
+       38.7929132,
+       8.9910009
+      ],
+      [
+       38.7930678,
+       8.9911094
+      ],
+      [
+       38.7929768,
+       8.991236
+      ],
+      [
+       38.7928222,
+       8.9911184
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "doubletree",
+    "model": "houses/doubletree.glb",
+    "origin": [
+     38.7929454,
+     8.9911169
+    ],
+    "height_m": 43,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1045588274653339"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.78431,
+       8.9994277
+      ],
+      [
+       38.784119,
+       8.9995542
+      ],
+      [
+       38.7840098,
+       8.9993915
+      ],
+      [
+       38.7842008,
+       8.9992649
+      ],
+      [
+       38.78431,
+       8.9994277
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "rundeck",
+    "model": "houses/rundeck.glb",
+    "origin": [
+     38.7841599,
+     8.9994096
+    ],
+    "height_m": 27,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "2400569484031481"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7790625,
+       8.997972
+      ],
+      [
+       38.7790262,
+       8.9980986
+      ],
+      [
+       38.7787988,
+       8.9980353
+      ],
+      [
+       38.7788352,
+       8.9979087
+      ],
+      [
+       38.7790625,
+       8.997972
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "balkonturm",
+    "model": "houses/balkonturm.glb",
+    "origin": [
+     38.7789307,
+     8.9980036
+    ],
+    "height_m": 32,
+    "height": "estimated from photos",
+    "walls_with_photo": [
+     0,
+     1
+    ],
+    "photos": [
+     "1757821368786212"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7899562,
+       8.987926
+      ],
+      [
+       38.7903392,
+       8.987926
+      ],
+      [
+       38.7903392,
+       8.9887541
+      ],
+      [
+       38.7899562,
+       8.9887541
+      ],
+      [
+       38.7899562,
+       8.987926
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-1",
+    "model": "street/1.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.789511,
+       8.9882712
+      ],
+      [
+       38.7901402,
+       8.9882712
+      ],
+      [
+       38.7901402,
+       8.988923
+      ],
+      [
+       38.789511,
+       8.988923
+      ],
+      [
+       38.789511,
+       8.9882712
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-2",
+    "model": "street/2.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7894369,
+       8.9883768
+      ],
+      [
+       38.789697,
+       8.9883768
+      ],
+      [
+       38.789697,
+       8.9890054
+      ],
+      [
+       38.7894369,
+       8.9890054
+      ],
+      [
+       38.7894369,
+       8.9883768
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-3",
+    "model": "street/3.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7887173,
+       8.9886333
+      ],
+      [
+       38.7893173,
+       8.9886333
+      ],
+      [
+       38.7893173,
+       8.9891692
+      ],
+      [
+       38.7887173,
+       8.9891692
+      ],
+      [
+       38.7887173,
+       8.9886333
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-4",
+    "model": "street/4.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7885201,
+       8.9888259
+      ],
+      [
+       38.788918,
+       8.9888259
+      ],
+      [
+       38.788918,
+       8.9894036
+      ],
+      [
+       38.7885201,
+       8.9894036
+      ],
+      [
+       38.7885201,
+       8.9888259
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-5",
+    "model": "street/5.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7879016,
+       8.9888883
+      ],
+      [
+       38.7885112,
+       8.9888883
+      ],
+      [
+       38.7885112,
+       8.9894439
+      ],
+      [
+       38.7879016,
+       8.9894439
+      ],
+      [
+       38.7879016,
+       8.9888883
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-6",
+    "model": "street/6.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7875266,
+       8.9890238
+      ],
+      [
+       38.7878756,
+       8.9890238
+      ],
+      [
+       38.7878756,
+       8.9897937
+      ],
+      [
+       38.7875266,
+       8.9897937
+      ],
+      [
+       38.7875266,
+       8.9890238
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-7",
+    "model": "street/7.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7870846,
+       8.9890783
+      ],
+      [
+       38.7876109,
+       8.9890783
+      ],
+      [
+       38.7876109,
+       8.9898674
+      ],
+      [
+       38.7870846,
+       8.9898674
+      ],
+      [
+       38.7870846,
+       8.9890783
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-8",
+    "model": "street/8.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7868257,
+       8.9894861
+      ],
+      [
+       38.787299,
+       8.9894861
+      ],
+      [
+       38.787299,
+       8.9900419
+      ],
+      [
+       38.7868257,
+       8.9900419
+      ],
+      [
+       38.7868257,
+       8.9894861
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-9",
+    "model": "street/9.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7863154,
+       8.9894934
+      ],
+      [
+       38.7868991,
+       8.9894934
+      ],
+      [
+       38.7868991,
+       8.9901677
+      ],
+      [
+       38.7863154,
+       8.9901677
+      ],
+      [
+       38.7863154,
+       8.9894934
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-10",
+    "model": "street/10.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7858533,
+       8.9897605
+      ],
+      [
+       38.786418,
+       8.9897605
+      ],
+      [
+       38.786418,
+       8.9903443
+      ],
+      [
+       38.7858533,
+       8.9903443
+      ],
+      [
+       38.7858533,
+       8.9897605
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-11",
+    "model": "street/11.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.785926,
+       8.9904625
+      ],
+      [
+       38.7860752,
+       8.9904625
+      ],
+      [
+       38.7860752,
+       8.9905425
+      ],
+      [
+       38.785926,
+       8.9905425
+      ],
+      [
+       38.785926,
+       8.9904625
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-12",
+    "model": "street/12.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7852152,
+       8.9904905
+      ],
+      [
+       38.7857005,
+       8.9904905
+      ],
+      [
+       38.7857005,
+       8.9906613
+      ],
+      [
+       38.7852152,
+       8.9906613
+      ],
+      [
+       38.7852152,
+       8.9904905
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-13",
+    "model": "street/13.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7848657,
+       8.9903163
+      ],
+      [
+       38.7852084,
+       8.9903163
+      ],
+      [
+       38.7852084,
+       8.9908687
+      ],
+      [
+       38.7848657,
+       8.9908687
+      ],
+      [
+       38.7848657,
+       8.9903163
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-14",
+    "model": "street/14.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.784297,
+       8.9904782
+      ],
+      [
+       38.7848558,
+       8.9904782
+      ],
+      [
+       38.7848558,
+       8.9910881
+      ],
+      [
+       38.784297,
+       8.9910881
+      ],
+      [
+       38.784297,
+       8.9904782
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-15",
+    "model": "street/15.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7839998,
+       8.9906106
+      ],
+      [
+       38.7845076,
+       8.9906106
+      ],
+      [
+       38.7845076,
+       8.9912117
+      ],
+      [
+       38.7839998,
+       8.9912117
+      ],
+      [
+       38.7839998,
+       8.9906106
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-16",
+    "model": "street/16.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7836202,
+       8.9907941
+      ],
+      [
+       38.7840513,
+       8.9907941
+      ],
+      [
+       38.7840513,
+       8.9913097
+      ],
+      [
+       38.7836202,
+       8.9913097
+      ],
+      [
+       38.7836202,
+       8.9907941
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-17",
+    "model": "street/17.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7830731,
+       8.9910753
+      ],
+      [
+       38.7836726,
+       8.9910753
+      ],
+      [
+       38.7836726,
+       8.9914807
+      ],
+      [
+       38.7830731,
+       8.9914807
+      ],
+      [
+       38.7830731,
+       8.9910753
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-18",
+    "model": "street/18.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7828469,
+       8.9911092
+      ],
+      [
+       38.7833127,
+       8.9911092
+      ],
+      [
+       38.7833127,
+       8.9919254
+      ],
+      [
+       38.7828469,
+       8.9919254
+      ],
+      [
+       38.7828469,
+       8.9911092
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-19",
+    "model": "street/19.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7824886,
+       8.9911544
+      ],
+      [
+       38.7826935,
+       8.9911544
+      ],
+      [
+       38.7826935,
+       8.9912685
+      ],
+      [
+       38.7824886,
+       8.9912685
+      ],
+      [
+       38.7824886,
+       8.9911544
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-20",
+    "model": "street/20.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7810872,
+       8.9916768
+      ],
+      [
+       38.7815034,
+       8.9916768
+      ],
+      [
+       38.7815034,
+       8.9922176
+      ],
+      [
+       38.7810872,
+       8.9922176
+      ],
+      [
+       38.7810872,
+       8.9916768
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-23",
+    "model": "street/23.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7806177,
+       8.9917706
+      ],
+      [
+       38.7810896,
+       8.9917706
+      ],
+      [
+       38.7810896,
+       8.9924252
+      ],
+      [
+       38.7806177,
+       8.9924252
+      ],
+      [
+       38.7806177,
+       8.9917706
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-24",
+    "model": "street/24.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7801934,
+       8.991832
+      ],
+      [
+       38.780648,
+       8.991832
+      ],
+      [
+       38.780648,
+       8.9925175
+      ],
+      [
+       38.7801934,
+       8.9925175
+      ],
+      [
+       38.7801934,
+       8.991832
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-25",
+    "model": "street/25.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.779916,
+       8.9924185
+      ],
+      [
+       38.7803582,
+       8.9924185
+      ],
+      [
+       38.7803582,
+       8.9925511
+      ],
+      [
+       38.779916,
+       8.9925511
+      ],
+      [
+       38.779916,
+       8.9924185
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-26",
+    "model": "street/26.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7793938,
+       8.9919374
+      ],
+      [
+       38.779915,
+       8.9919374
+      ],
+      [
+       38.779915,
+       8.9926322
+      ],
+      [
+       38.7793938,
+       8.9926322
+      ],
+      [
+       38.7793938,
+       8.9919374
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-27",
+    "model": "street/27.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7784274,
+       8.993367
+      ],
+      [
+       38.7784677,
+       8.993367
+      ],
+      [
+       38.7784677,
+       8.9938277
+      ],
+      [
+       38.7784274,
+       8.9938277
+      ],
+      [
+       38.7784274,
+       8.993367
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-31",
+    "model": "street/31.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.778387,
+       8.9940949
+      ],
+      [
+       38.7788107,
+       8.9940949
+      ],
+      [
+       38.7788107,
+       8.9943057
+      ],
+      [
+       38.778387,
+       8.9943057
+      ],
+      [
+       38.778387,
+       8.9940949
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-32",
+    "model": "street/32.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7782564,
+       8.9942034
+      ],
+      [
+       38.7787445,
+       8.9942034
+      ],
+      [
+       38.7787445,
+       8.9946816
+      ],
+      [
+       38.7782564,
+       8.9946816
+      ],
+      [
+       38.7782564,
+       8.9942034
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-33",
+    "model": "street/33.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7783541,
+       8.9946836
+      ],
+      [
+       38.7787179,
+       8.9946836
+      ],
+      [
+       38.7787179,
+       8.9951029
+      ],
+      [
+       38.7783541,
+       8.9951029
+      ],
+      [
+       38.7783541,
+       8.9946836
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-34",
+    "model": "street/34.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7783856,
+       8.9951344
+      ],
+      [
+       38.7784324,
+       8.9951344
+      ],
+      [
+       38.7784324,
+       8.9954429
+      ],
+      [
+       38.7783856,
+       8.9954429
+      ],
+      [
+       38.7783856,
+       8.9951344
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-35",
+    "model": "street/35.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7784763,
+       8.9955769
+      ],
+      [
+       38.7788862,
+       8.9955769
+      ],
+      [
+       38.7788862,
+       8.9959359
+      ],
+      [
+       38.7784763,
+       8.9959359
+      ],
+      [
+       38.7784763,
+       8.9955769
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-36",
+    "model": "street/36.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7785608,
+       8.9960132
+      ],
+      [
+       38.7786361,
+       8.9960132
+      ],
+      [
+       38.7786361,
+       8.9963508
+      ],
+      [
+       38.7785608,
+       8.9963508
+      ],
+      [
+       38.7785608,
+       8.9960132
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-37",
+    "model": "street/37.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7787459,
+       8.9967031
+      ],
+      [
+       38.7787677,
+       8.9967031
+      ],
+      [
+       38.7787677,
+       8.9968695
+      ],
+      [
+       38.7787459,
+       8.9968695
+      ],
+      [
+       38.7787459,
+       8.9967031
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-38",
+    "model": "street/38.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7792061,
+       8.9971693
+      ],
+      [
+       38.779401,
+       8.9971693
+      ],
+      [
+       38.779401,
+       8.9975488
+      ],
+      [
+       38.7792061,
+       8.9975488
+      ],
+      [
+       38.7792061,
+       8.9971693
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-40",
+    "model": "street/40.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7789081,
+       8.9977457
+      ],
+      [
+       38.7794691,
+       8.9977457
+      ],
+      [
+       38.7794691,
+       8.9981287
+      ],
+      [
+       38.7789081,
+       8.9981287
+      ],
+      [
+       38.7789081,
+       8.9977457
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-41",
+    "model": "street/41.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7790584,
+       8.9981153
+      ],
+      [
+       38.7795103,
+       8.9981153
+      ],
+      [
+       38.7795103,
+       8.9984545
+      ],
+      [
+       38.7790584,
+       8.9984545
+      ],
+      [
+       38.7790584,
+       8.9981153
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-42",
+    "model": "street/42.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7792264,
+       8.9984588
+      ],
+      [
+       38.7795491,
+       8.9984588
+      ],
+      [
+       38.7795491,
+       8.9989176
+      ],
+      [
+       38.7792264,
+       8.9989176
+      ],
+      [
+       38.7792264,
+       8.9984588
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-43",
+    "model": "street/43.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7792397,
+       8.99891
+      ],
+      [
+       38.7797163,
+       8.99891
+      ],
+      [
+       38.7797163,
+       8.9993704
+      ],
+      [
+       38.7792397,
+       8.9993704
+      ],
+      [
+       38.7792397,
+       8.99891
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-44",
+    "model": "street/44.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.779317,
+       8.9993616
+      ],
+      [
+       38.7796567,
+       8.9993616
+      ],
+      [
+       38.7796567,
+       8.999604
+      ],
+      [
+       38.779317,
+       8.999604
+      ],
+      [
+       38.779317,
+       8.9993616
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-45",
+    "model": "street/45.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7797955,
+       9.0006103
+      ],
+      [
+       38.7798306,
+       9.0006103
+      ],
+      [
+       38.7798306,
+       9.0008588
+      ],
+      [
+       38.7797955,
+       9.0008588
+      ],
+      [
+       38.7797955,
+       9.0006103
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-48",
+    "model": "street/48.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7795563,
+       9.0010333
+      ],
+      [
+       38.7799423,
+       9.0010333
+      ],
+      [
+       38.7799423,
+       9.0015705
+      ],
+      [
+       38.7795563,
+       9.0015705
+      ],
+      [
+       38.7795563,
+       9.0010333
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-49",
+    "model": "street/49.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7795909,
+       9.0015736
+      ],
+      [
+       38.7800003,
+       9.0015736
+      ],
+      [
+       38.7800003,
+       9.001988
+      ],
+      [
+       38.7795909,
+       9.001988
+      ],
+      [
+       38.7795909,
+       9.0015736
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-50",
+    "model": "street/50.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7795998,
+       9.0019493
+      ],
+      [
+       38.7799982,
+       9.0019493
+      ],
+      [
+       38.7799982,
+       9.0024542
+      ],
+      [
+       38.7795998,
+       9.0024542
+      ],
+      [
+       38.7795998,
+       9.0019493
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-51",
+    "model": "street/51.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.779684,
+       9.0023959
+      ],
+      [
+       38.7801822,
+       9.0023959
+      ],
+      [
+       38.7801822,
+       9.0028084
+      ],
+      [
+       38.779684,
+       9.0028084
+      ],
+      [
+       38.779684,
+       9.0023959
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-52",
+    "model": "street/52.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7797215,
+       9.0027565
+      ],
+      [
+       38.7800557,
+       9.0027565
+      ],
+      [
+       38.7800557,
+       9.003306
+      ],
+      [
+       38.7797215,
+       9.003306
+      ],
+      [
+       38.7797215,
+       9.0027565
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-53",
+    "model": "street/53.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7796728,
+       9.0032643
+      ],
+      [
+       38.7797903,
+       9.0032643
+      ],
+      [
+       38.7797903,
+       9.0033819
+      ],
+      [
+       38.7796728,
+       9.0033819
+      ],
+      [
+       38.7796728,
+       9.0032643
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-54",
+    "model": "street/54.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7809446,
+       9.0030793
+      ],
+      [
+       38.7810501,
+       9.0030793
+      ],
+      [
+       38.7810501,
+       9.0035554
+      ],
+      [
+       38.7809446,
+       9.0035554
+      ],
+      [
+       38.7809446,
+       9.0030793
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-56",
+    "model": "street/56.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7807851,
+       9.0023451
+      ],
+      [
+       38.7807985,
+       9.0023451
+      ],
+      [
+       38.7807985,
+       9.0023916
+      ],
+      [
+       38.7807851,
+       9.0023916
+      ],
+      [
+       38.7807851,
+       9.0023451
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-57",
+    "model": "street/57.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7812066,
+       9.0022446
+      ],
+      [
+       38.781759,
+       9.0022446
+      ],
+      [
+       38.781759,
+       9.0026925
+      ],
+      [
+       38.7812066,
+       9.0026925
+      ],
+      [
+       38.7812066,
+       9.0022446
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-58",
+    "model": "street/58.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7813684,
+       9.0019309
+      ],
+      [
+       38.7818429,
+       9.0019309
+      ],
+      [
+       38.7818429,
+       9.0024631
+      ],
+      [
+       38.7813684,
+       9.0024631
+      ],
+      [
+       38.7813684,
+       9.0019309
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-59",
+    "model": "street/59.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7815147,
+       9.0013817
+      ],
+      [
+       38.7816781,
+       9.0013817
+      ],
+      [
+       38.7816781,
+       9.0018486
+      ],
+      [
+       38.7815147,
+       9.0018486
+      ],
+      [
+       38.7815147,
+       9.0013817
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-60",
+    "model": "street/60.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7820062,
+       9.0011299
+      ],
+      [
+       38.7821858,
+       9.0011299
+      ],
+      [
+       38.7821858,
+       9.0012658
+      ],
+      [
+       38.7820062,
+       9.0012658
+      ],
+      [
+       38.7820062,
+       9.0011299
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-61",
+    "model": "street/61.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7821441,
+       9.0009095
+      ],
+      [
+       38.7827548,
+       9.0009095
+      ],
+      [
+       38.7827548,
+       9.0015544
+      ],
+      [
+       38.7821441,
+       9.0015544
+      ],
+      [
+       38.7821441,
+       9.0009095
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-62",
+    "model": "street/62.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.782554,
+       9.0005963
+      ],
+      [
+       38.7831951,
+       9.0005963
+      ],
+      [
+       38.7831951,
+       9.0011778
+      ],
+      [
+       38.782554,
+       9.0011778
+      ],
+      [
+       38.782554,
+       9.0005963
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-63",
+    "model": "street/63.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7828589,
+       9.0003414
+      ],
+      [
+       38.7833792,
+       9.0003414
+      ],
+      [
+       38.7833792,
+       9.0009427
+      ],
+      [
+       38.7828589,
+       9.0009427
+      ],
+      [
+       38.7828589,
+       9.0003414
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-64",
+    "model": "street/64.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7831329,
+       8.9999933
+      ],
+      [
+       38.783753,
+       8.9999933
+      ],
+      [
+       38.783753,
+       9.0006103
+      ],
+      [
+       38.7831329,
+       9.0006103
+      ],
+      [
+       38.7831329,
+       8.9999933
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-65",
+    "model": "street/65.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7834696,
+       8.9997546
+      ],
+      [
+       38.7840182,
+       8.9997546
+      ],
+      [
+       38.7840182,
+       9.0002501
+      ],
+      [
+       38.7834696,
+       9.0002501
+      ],
+      [
+       38.7834696,
+       8.9997546
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-66",
+    "model": "street/66.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.783836,
+       8.9992859
+      ],
+      [
+       38.784454,
+       8.9992859
+      ],
+      [
+       38.784454,
+       9.0000377
+      ],
+      [
+       38.783836,
+       9.0000377
+      ],
+      [
+       38.783836,
+       8.9992859
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-67",
+    "model": "street/67.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7843453,
+       8.9992352
+      ],
+      [
+       38.7847282,
+       8.9992352
+      ],
+      [
+       38.7847282,
+       8.9998179
+      ],
+      [
+       38.7843453,
+       8.9998179
+      ],
+      [
+       38.7843453,
+       8.9992352
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-68",
+    "model": "street/68.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7844241,
+       8.9988256
+      ],
+      [
+       38.7851812,
+       8.9988256
+      ],
+      [
+       38.7851812,
+       8.9994835
+      ],
+      [
+       38.7844241,
+       8.9994835
+      ],
+      [
+       38.7844241,
+       8.9988256
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-69",
+    "model": "street/69.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7847595,
+       8.9987926
+      ],
+      [
+       38.7853311,
+       8.9987926
+      ],
+      [
+       38.7853311,
+       8.9993074
+      ],
+      [
+       38.7847595,
+       8.9993074
+      ],
+      [
+       38.7847595,
+       8.9987926
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-70",
+    "model": "street/70.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7851429,
+       8.998367
+      ],
+      [
+       38.7859232,
+       8.998367
+      ],
+      [
+       38.7859232,
+       8.9991453
+      ],
+      [
+       38.7851429,
+       8.9991453
+      ],
+      [
+       38.7851429,
+       8.998367
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-71",
+    "model": "street/71.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7856994,
+       8.998374
+      ],
+      [
+       38.786206,
+       8.998374
+      ],
+      [
+       38.786206,
+       8.9987786
+      ],
+      [
+       38.7856994,
+       8.9987786
+      ],
+      [
+       38.7856994,
+       8.998374
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-72",
+    "model": "street/72.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7859322,
+       8.99795
+      ],
+      [
+       38.7866295,
+       8.99795
+      ],
+      [
+       38.7866295,
+       8.998618
+      ],
+      [
+       38.7859322,
+       8.998618
+      ],
+      [
+       38.7859322,
+       8.99795
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-73",
+    "model": "street/73.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7862747,
+       8.9973822
+      ],
+      [
+       38.7867989,
+       8.9973822
+      ],
+      [
+       38.7867989,
+       8.9983158
+      ],
+      [
+       38.7862747,
+       8.9983158
+      ],
+      [
+       38.7862747,
+       8.9973822
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-74",
+    "model": "street/74.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7865424,
+       8.9970989
+      ],
+      [
+       38.7869934,
+       8.9970989
+      ],
+      [
+       38.7869934,
+       8.9981296
+      ],
+      [
+       38.7865424,
+       8.9981296
+      ],
+      [
+       38.7865424,
+       8.9970989
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-75",
+    "model": "street/75.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7867426,
+       8.9969566
+      ],
+      [
+       38.787084,
+       8.9969566
+      ],
+      [
+       38.787084,
+       8.9971451
+      ],
+      [
+       38.7867426,
+       8.9971451
+      ],
+      [
+       38.7867426,
+       8.9969566
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-76",
+    "model": "street/76.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7871039,
+       8.996711
+      ],
+      [
+       38.7878316,
+       8.996711
+      ],
+      [
+       38.7878316,
+       8.9973159
+      ],
+      [
+       38.7871039,
+       8.9973159
+      ],
+      [
+       38.7871039,
+       8.996711
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-77",
+    "model": "street/77.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7873905,
+       8.996336
+      ],
+      [
+       38.7877223,
+       8.996336
+      ],
+      [
+       38.7877223,
+       8.99671
+      ],
+      [
+       38.7873905,
+       8.99671
+      ],
+      [
+       38.7873905,
+       8.996336
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-78",
+    "model": "street/78.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7876921,
+       8.9960898
+      ],
+      [
+       38.7879062,
+       8.9960898
+      ],
+      [
+       38.7879062,
+       8.9963948
+      ],
+      [
+       38.7876921,
+       8.9963948
+      ],
+      [
+       38.7876921,
+       8.9960898
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-79",
+    "model": "street/79.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7879867,
+       8.9957056
+      ],
+      [
+       38.7883047,
+       8.9957056
+      ],
+      [
+       38.7883047,
+       8.9960412
+      ],
+      [
+       38.7879867,
+       8.9960412
+      ],
+      [
+       38.7879867,
+       8.9957056
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-80",
+    "model": "street/80.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.788297,
+       8.9953519
+      ],
+      [
+       38.7887734,
+       8.9953519
+      ],
+      [
+       38.7887734,
+       8.9960315
+      ],
+      [
+       38.788297,
+       8.9960315
+      ],
+      [
+       38.788297,
+       8.9953519
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-81",
+    "model": "street/81.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7885146,
+       8.9951339
+      ],
+      [
+       38.78899,
+       8.9951339
+      ],
+      [
+       38.78899,
+       8.9953886
+      ],
+      [
+       38.7885146,
+       8.9953886
+      ],
+      [
+       38.7885146,
+       8.9951339
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-82",
+    "model": "street/82.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7889909,
+       8.9948141
+      ],
+      [
+       38.7892866,
+       8.9948141
+      ],
+      [
+       38.7892866,
+       8.9951329
+      ],
+      [
+       38.7889909,
+       8.9951329
+      ],
+      [
+       38.7889909,
+       8.9948141
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-83",
+    "model": "street/83.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.789177,
+       8.9945118
+      ],
+      [
+       38.7895998,
+       8.9945118
+      ],
+      [
+       38.7895998,
+       8.9948322
+      ],
+      [
+       38.789177,
+       8.9948322
+      ],
+      [
+       38.789177,
+       8.9945118
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-84",
+    "model": "street/84.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7895421,
+       8.9942322
+      ],
+      [
+       38.7901256,
+       8.9942322
+      ],
+      [
+       38.7901256,
+       8.9948686
+      ],
+      [
+       38.7895421,
+       8.9948686
+      ],
+      [
+       38.7895421,
+       8.9942322
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-85",
+    "model": "street/85.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7901579,
+       8.9934955
+      ],
+      [
+       38.7907646,
+       8.9934955
+      ],
+      [
+       38.7907646,
+       8.9942637
+      ],
+      [
+       38.7901579,
+       8.9942637
+      ],
+      [
+       38.7901579,
+       8.9934955
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-87",
+    "model": "street/87.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7904696,
+       8.9933347
+      ],
+      [
+       38.7910701,
+       8.9933347
+      ],
+      [
+       38.7910701,
+       8.9936883
+      ],
+      [
+       38.7904696,
+       8.9936883
+      ],
+      [
+       38.7904696,
+       8.9933347
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-88",
+    "model": "street/88.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7907962,
+       8.9929884
+      ],
+      [
+       38.7913683,
+       8.9929884
+      ],
+      [
+       38.7913683,
+       8.9936617
+      ],
+      [
+       38.7907962,
+       8.9936617
+      ],
+      [
+       38.7907962,
+       8.9929884
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-89",
+    "model": "street/89.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7910709,
+       8.9925788
+      ],
+      [
+       38.7915014,
+       8.9925788
+      ],
+      [
+       38.7915014,
+       8.9932426
+      ],
+      [
+       38.7910709,
+       8.9932426
+      ],
+      [
+       38.7910709,
+       8.9925788
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-90",
+    "model": "street/90.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7913111,
+       8.992228
+      ],
+      [
+       38.7918413,
+       8.992228
+      ],
+      [
+       38.7918413,
+       8.9926798
+      ],
+      [
+       38.7913111,
+       8.9926798
+      ],
+      [
+       38.7913111,
+       8.992228
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-91",
+    "model": "street/91.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7914474,
+       8.991733
+      ],
+      [
+       38.792114,
+       8.991733
+      ],
+      [
+       38.792114,
+       8.992475
+      ],
+      [
+       38.7914474,
+       8.992475
+      ],
+      [
+       38.7914474,
+       8.991733
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-92",
+    "model": "street/92.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.791844,
+       8.9915521
+      ],
+      [
+       38.7923461,
+       8.9915521
+      ],
+      [
+       38.7923461,
+       8.992085
+      ],
+      [
+       38.791844,
+       8.992085
+      ],
+      [
+       38.791844,
+       8.9915521
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-93",
+    "model": "street/93.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7919539,
+       8.9911483
+      ],
+      [
+       38.7925649,
+       8.9911483
+      ],
+      [
+       38.7925649,
+       8.9918017
+      ],
+      [
+       38.7919539,
+       8.9918017
+      ],
+      [
+       38.7919539,
+       8.9911483
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-94",
+    "model": "street/94.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7923421,
+       8.9909073
+      ],
+      [
+       38.7928875,
+       8.9909073
+      ],
+      [
+       38.7928875,
+       8.9912996
+      ],
+      [
+       38.7923421,
+       8.9912996
+      ],
+      [
+       38.7923421,
+       8.9909073
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-95",
+    "model": "street/95.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7924553,
+       8.9905428
+      ],
+      [
+       38.7927932,
+       8.9905428
+      ],
+      [
+       38.7927932,
+       8.9908004
+      ],
+      [
+       38.7924553,
+       8.9908004
+      ],
+      [
+       38.7924553,
+       8.9905428
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-96",
+    "model": "street/96.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7926669,
+       8.9899054
+      ],
+      [
+       38.7930149,
+       8.9899054
+      ],
+      [
+       38.7930149,
+       8.9905425
+      ],
+      [
+       38.7926669,
+       8.9905425
+      ],
+      [
+       38.7926669,
+       8.9899054
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-97",
+    "model": "street/97.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       38.7932047,
+       8.9897428
+      ],
+      [
+       38.7932858,
+       8.9897428
+      ],
+      [
+       38.7932858,
+       8.9898173
+      ],
+      [
+       38.7932047,
+       8.9898173
+      ],
+      [
+       38.7932047,
+       8.9897428
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "street-98",
+    "model": "street/98.glb",
+    "origin": [
+     38.782,
+     8.9945
+    ],
+    "height": "measured",
+    "note": "box around all fronts of a 48 m stretch of street"
+   }
+  }
+ ]
+}

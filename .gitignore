@@ -1,0 +1,4 @@
+.mapillary
+cache/
+public/
+__pycache__/
